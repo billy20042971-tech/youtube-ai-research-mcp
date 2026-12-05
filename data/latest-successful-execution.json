@@ -1,10 +1,10 @@
 {
-  "execution_id": "gh-47318279008-attempt-1",
+  "execution_id": "gh-47470352181-attempt-1",
   "workflow": "Daily YouTube Research via MCP",
   "status": "SUCCESS",
-  "started_at": "2026-12-04T10:41:41Z",
-  "completed_at": "2026-12-04T10:45:11.830493+00:00",
-  "github_run_id": "47318279008",
+  "started_at": "2026-12-05T02:55:57Z",
+  "completed_at": "2026-12-05T02:59:33.404241+00:00",
+  "github_run_id": "47470352181",
   "github_run_attempt": "1",
   "trigger": "schedule",
   "recovery_attempt": false,
@@ -14,7 +14,7 @@
   "verification": "PASS",
   "failure_reason": null,
   "recovery_action": null,
-  "data_generated_at": "2026-12-04T10:42:24.991815+00:00",
+  "data_generated_at": "2026-12-05T02:56:41.192659+00:00",
   "data_verification": {
     "fresh_videos": 39,
     "stale_or_invalid_videos": 0,
