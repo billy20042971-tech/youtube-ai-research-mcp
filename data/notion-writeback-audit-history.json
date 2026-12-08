@@ -806,6 +806,26 @@
       "readback_content_sha256": "d29a1044978993460a5cda09173a40c11b3a8bea403ef759532f29b69e5f512a",
       "sample_count": 39,
       "github_run_id": "47736861205"
+    },
+    {
+      "execution_id": "gh-48008108870-attempt-1",
+      "status": "PASS",
+      "page_block_verification": "PASS_FULL_SEQUENCE_TYPE_AND_TEXT",
+      "comment_verification": "PASS_EXACT_ID_EXECUTION_ID_AND_FULL_CONTENT",
+      "verification_scope": "GitHub Actions verified the target page via the Notion API; connector-side visibility is not directly callable from this workflow.",
+      "checked_at": "2026-12-08T07:13:46.082324+00:00",
+      "database_id": "8eeeca64-4e1f-4687-a361-1f5124a0c5c8",
+      "page_id": "43040065-15d9-81d2-9de7-f622847706b8",
+      "report_date": "2026-12-08",
+      "page_title": "2026-12-08 | 每日 AI 情報雷達",
+      "comment_id": "43040065-15d9-8184-818e-001d414504ae",
+      "writeback_verified": true,
+      "readback_verified": true,
+      "deep_briefing_blocks": 168,
+      "deep_briefing_readback_verified": true,
+      "readback_content_sha256": "6339b956f01524c8d5f6475420e945c702f2fcc2fc24e5867bcf35fed876aa03",
+      "sample_count": 39,
+      "github_run_id": "48008108870"
     }
   ]
 }
