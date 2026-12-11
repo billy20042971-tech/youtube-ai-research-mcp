@@ -1,22 +1,96 @@
 {
-  "generated_at": "2026-12-10T09:45:48.823863+00:00",
+  "generated_at": "2026-12-11T10:56:47.758764+00:00",
   "recent_72h_sample": {
     "AI賺錢": [
+      {
+        "video_id": "_t_gA6vAm3A",
+        "title": "美国封锁算力，却可能逼出另一种AI！DeepSeek、MiniMax如何把AI做成制造业？",
+        "channel_title": "人民公园说AI",
+        "published_at": "2026-12-10T11:00:03Z",
+        "views": 18944,
+        "likes": 127,
+        "comments_count": 20,
+        "url": "https://www.youtube.com/watch?v=_t_gA6vAm3A",
+        "query_rank": 1,
+        "comments_obtained_count": 12,
+        "comments": [
+          {
+            "text": "🔥訂閱「JustSayAI早晚報」· 每日兩封 · 一鍵聽報 ，支持IM+郵件+MCP：https://justsayai.org/youtube",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "製造業是個返的概念，只要規模化了，成本價格都會下來，有時是絕對價格，有時是相對價格，經濟學的基本原則",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "量不解决重要的问题。以后AI在AI4S的领域有突破的话，走量的大路货模型是没办法作出好的研发的。",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "coding是普通需求，token流量大，但中美模型都能很好coding，没有多少利润。美国模型的优势是多模态协同，跨知识领域和英语文本输出质量上，不差钱的美国政府，医疗机构，国防，金融和法律业务付得起, 也不可能用中国模型。",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "但是假设美国模型领先国内3代 或 100代 但是中国也绝对不使用。这个竞争本身没意义，中国最厉害就是绝对不用。",
+            "likes": 1,
+            "reply_count": 0
+          },
+          {
+            "text": "美国公司想所有人都用我的ai产品，然后ai产品金融化，所有由ai衍生的产品所生成的利润都是可以货币化并转化为金融产品参与到股票期货市场。中国的思路是ai基建化，所有实体生产都享受到低价普及化的ai服务，因此整个社会产生的利润提升远高于卖ai产品本身。眼里不会只有卖token的那80%的利润。二者出发点不一样，必然导致选择路径不一样。从马经的理论看，所有阻碍提升社会生产力的行为必然会被碾压，后者最终将站上顶峰。",
+            "likes": 10,
+            "reply_count": 0
+          },
+          {
+            "text": "沒淡硬扯。",
+            "likes": 3,
+            "reply_count": 1
+          },
+          {
+            "text": "搞笑吗？49套餐只能问一个问题M4",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "AI剪辑吗？感觉剪辑逻辑非常跳跃",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "主持人，你有一个缺点，不知道是不是剪辑的原因，你老喜欢打断嘉宾的说话，这样很不礼貌，观众也觉得你特别喜欢抢风头。",
+            "likes": 3,
+            "reply_count": 0
+          },
+          {
+            "text": "中国真有能力发展AI吗 ？没有台湾的高科技与高端晶片的支持，中国是没能力发展AI的。",
+            "likes": 0,
+            "reply_count": 5
+          },
+          {
+            "text": "意識形態嚴重的，邏輯都有問題！後一句打臉前一句，白衣的發言邏輯很怪！",
+            "likes": 2,
+            "reply_count": 0
+          }
+        ]
+      },
       {
         "video_id": "7AMQHyPvW4c",
         "title": "如何用AI做视频在Youtube赚钱？AI频道的技术实现路线、运营数据硬核分享。DSH/Codex/Antigravity + Qwen + MinimaxH3齐上阵！",
         "channel_title": "抡锤者",
         "published_at": "2026-12-09T02:00:31Z",
-        "views": 6550,
-        "likes": 118,
+        "views": 7017,
+        "likes": 119,
         "comments_count": 21,
         "url": "https://www.youtube.com/watch?v=7AMQHyPvW4c",
-        "query_rank": 1,
+        "query_rank": 2,
         "comments_obtained_count": 13,
         "comments": [
           {
             "text": "锤哥，纯干货，不错。有借鉴意义",
-            "likes": 1,
+            "likes": 2,
             "reply_count": 0
           },
           {
@@ -30,11 +104,6 @@
             "reply_count": 0
           },
           {
-            "text": "终于上干货了",
-            "likes": 0,
-            "reply_count": 0
-          },
-          {
             "text": "锤哥能否分享一下自动化制作视频所用到的一些工具（比方说codex，搭配哪些skills）",
             "likes": 0,
             "reply_count": 0
@@ -43,6 +112,11 @@
             "text": "最近被优化失业，正准备开干，谢谢锤哥无私分享",
             "likes": 1,
             "reply_count": 2
+          },
+          {
+            "text": "终于上干货了",
+            "likes": 0,
+            "reply_count": 0
           },
           {
             "text": "问一个小问题，锤哥的收益提现用的汇丰卡吗",
@@ -65,9 +139,9 @@
             "reply_count": 1
           },
           {
-            "text": "小特声音垫点儿电音之类的. 让它有独特的辨识度.",
+            "text": "特总一个月要用掉多少钱的token/会员啊？",
             "likes": 0,
-            "reply_count": 3
+            "reply_count": 0
           },
           {
             "text": "特总一个月要用掉多少钱的token/会员啊",
@@ -75,137 +149,142 @@
             "reply_count": 0
           },
           {
-            "text": "特总一个月要用掉多少钱的token/会员啊？",
+            "text": "小特声音垫点儿电音之类的. 让它有独特的辨识度.",
             "likes": 0,
-            "reply_count": 0
+            "reply_count": 3
           }
         ]
       },
       {
-        "video_id": "YoknIJ3j4Bo",
-        "title": "AI真的沒有泡沫？輝達、台積電賺到爆，買晶片的企業卻愈借愈多　Google傳轉單聯發科、英特爾追5年仍吃力　台積電卻敢一路押到2031！｜【MIT趨勢先知】94要賺錢",
-        "channel_title": "94要賺錢",
-        "published_at": "2026-12-07T12:00:06Z",
-        "views": 8519,
-        "likes": 49,
-        "comments_count": 9,
-        "url": "https://www.youtube.com/watch?v=YoknIJ3j4Bo",
-        "query_rank": 2,
-        "comments_obtained_count": 8,
-        "comments": [
-          {
-            "text": "三星海力士才是賺到爆",
-            "likes": 0,
-            "reply_count": 0
-          },
-          {
-            "text": "AI 會有泡沫？😂😂😂\n算力競爭就難說！",
-            "likes": 0,
-            "reply_count": 0
-          },
-          {
-            "text": "AI還沒開始就泡沫了",
-            "likes": 0,
-            "reply_count": 0
-          },
-          {
-            "text": "都是AI生產鏈上的一串蚂蚱,",
-            "likes": 0,
-            "reply_count": 0
-          },
-          {
-            "text": "產能生吃都不夠了還曬乾，台積電又不是只有 Nvidia，TPU, Apple…還有一堆產片在排隊",
-            "likes": 0,
-            "reply_count": 0
-          },
-          {
-            "text": "燒錢太兇功能與操作有問題的",
-            "likes": 0,
-            "reply_count": 0
-          },
-          {
-            "text": "AI 泡沫與台灣何不？台灣有護國神山，神功護體，一切好棒棒！！😂\n我很狗腿！😅",
-            "likes": 0,
-            "reply_count": 0
-          },
-          {
-            "text": "關稅讓川普政府賺到爆，大部分關稅加在物價上，高通膨讓美國民眾慘到爆。",
-            "likes": 0,
-            "reply_count": 0
-          }
-        ]
-      },
-      {
-        "video_id": "Wr-UrTNvXes",
-        "title": "珍奶遊戲還沒賺錢，進度先變成 -6000｜用 AI 賺100萬 Day4",
-        "channel_title": "Ava - 凜",
-        "published_at": "2026-12-07T11:00:03Z",
-        "views": 2181,
-        "likes": 75,
-        "comments_count": 14,
-        "url": "https://www.youtube.com/watch?v=Wr-UrTNvXes",
+        "video_id": "Eoyvub9ZxNo",
+        "title": "从股市估值到打工人的收入，算算AI这笔账",
+        "channel_title": "尖峰苏打",
+        "published_at": "2026-12-10T09:00:25Z",
+        "views": 4718,
+        "likes": 161,
+        "comments_count": 17,
+        "url": "https://www.youtube.com/watch?v=Eoyvub9ZxNo",
         "query_rank": 3,
         "comments_obtained_count": 12,
         "comments": [
           {
-            "text": "有關繪師這部分 可以請教CC的說 雖然妳已經找到了人選 XD",
+            "text": "曹工讲得角度让人思考良多，收益匪浅。",
+            "likes": 5,
+            "reply_count": 0
+          },
+          {
+            "text": "ANT 在暴打 比特币 爆金币😂……",
+            "likes": 4,
+            "reply_count": 0
+          },
+          {
+            "text": "很难想象这是个10/12 发的视频，ANT",
+            "likes": 1,
+            "reply_count": 0
+          },
+          {
+            "text": "算账现在基本成了AI专用语",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "曹工真知钓见😇",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "沒搶到頭香😂",
+            "likes": 1,
+            "reply_count": 0
+          },
+          {
+            "text": "我现在躺平",
+            "likes": 1,
+            "reply_count": 0
+          },
+          {
+            "text": "沙發",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "你覺得今日有幾億農民？🤡",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "看之前 支持共和党😂 看完之后 还是支持民主党比较合适……",
+            "likes": 1,
+            "reply_count": 2
+          },
+          {
+            "text": "😂😂😂只能說中國還是太遙遙領先了……中國內地公司破發已經是常態😂😂😂美國還是要努力追趕😂😂🎉",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "那美國四十萬億美元的國債泡沫不比AI泡沫大20倍嗎 美國不解體 那人類歷史就要改寫了",
             "likes": 2,
-            "reply_count": 0
-          },
+            "reply_count": 2
+          }
+        ]
+      },
+      {
+        "video_id": "bX7QD_yDDRc",
+        "title": "Steam 已經很多 AI 遊戲，我憑什麼賺 100 萬？｜Day7 回覆留言",
+        "channel_title": "Ava - 凜",
+        "published_at": "2026-12-10T13:00:03Z",
+        "views": 3803,
+        "likes": 72,
+        "comments_count": 19,
+        "url": "https://www.youtube.com/watch?v=bX7QD_yDDRc",
+        "query_rank": 4,
+        "comments_obtained_count": 9,
+        "comments": [
           {
-            "text": "這遊戲潛力無窮，可以跟各手搖店合作",
-            "likes": 1,
-            "reply_count": 0
-          },
-          {
-            "text": "打歐美圈，可以加克蘇魯、納美人、喪屍、外星人、黑色幽默\n打歐洲圈，把珍奶客製化，各種數值講究(像DressMakers那樣)\n打中國圈，便宜、無腦、刷金幣、喝珍奶修仙\n打印度圈，弄個邊喝邊跳群舞",
-            "likes": 0,
-            "reply_count": 0
-          },
-          {
-            "text": "跟賣珍奶的幸福堂合作，他們在美國有很多分店",
-            "likes": 1,
-            "reply_count": 0
-          },
-          {
-            "text": "給點建議…若是加入抽牌和肉鴿要素的話 有「流派」玩法才會讓人想重複開始遊戲。例如打小偷流、升級客人等級流、升級奶茶和珍珠品質流…這樣至少會讓人想玩三次。\n至於升級設備 我認為應該玩完一場獲得點數 可以在主畫面用點數升級。\n這種玩法才是符合現在人的習慣。",
-            "likes": 0,
-            "reply_count": 0
-          },
-          {
-            "text": "白頭髮出來了:o",
-            "likes": 1,
-            "reply_count": 0
-          },
-          {
-            "text": "加入可以跟對手搶客人吧，還是美食做成角色可以大亂鬥",
-            "likes": 0,
-            "reply_count": 0
-          },
-          {
-            "text": "要挑戰全Ai製作",
-            "likes": 1,
+            "text": "-先找手搖飲店員試玩-",
+            "likes": 3,
             "reply_count": 1
           },
           {
-            "text": "手搖飲，會有機會吸到 釘書機，活蛞蝓，壁虎，蟑螂蛋，金屬彈簧，菜瓜布，尖銳塑膠片，錫箔紙，黑色石礫，隱翅蟲.....之類的意外事件嗎?",
+            "text": "AI跟人都需要互相幫忙，沒有特別好玩，\n但是互相合作一定能有更適合更好玩的遊戲",
             "likes": 0,
             "reply_count": 1
           },
           {
-            "text": "啊，是我眼花？我看到一千多根白头发。。。。",
+            "text": "每日不斷更 那我留言也要跟上 天天來簽到 \n現在AI遊戲太多 好遊戲也很容易被淹沒在裡面了 ",
             "likes": 0,
-            "reply_count": 0
+            "reply_count": 2
           },
           {
-            "text": "我也是ing",
-            "likes": 0,
-            "reply_count": 0
+            "text": "我也在用AI做遊戲，但真的是看製作者！\nAI說到底就是工具，但讓遊戲好玩還是要由人去策劃、修美術、搞背景音樂，單純用AI產出沒有把關的遊戲才是真垃圾",
+            "likes": 1,
+            "reply_count": 1
           },
           {
-            "text": "😂一样 负数",
+            "text": "要靠遊戲賺100萬的計劃是要從遊戲上架以後才能開始有收益嗎🧐好奇在遊戲製作過程中能有賺錢的項目嗎？",
             "likes": 0,
-            "reply_count": 0
+            "reply_count": 1
+          },
+          {
+            "text": "反工真的超累每天都在做❤",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "YC 是蜥蜴人用AI製造的",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "90%有點以偏概全了，真的會寫程式只會拿來當工具，不會全部讓他寫。",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "大家都被粗製濫造的AI作品荼毒，才會看到AI就開槍。就好像大陸人不喜歡預製菜，感覺不新鮮、不好吃、有食安風險，但每年過年的年菜套組，也是一種預製菜，還不是吃得很開心。回過頭來說，AI只是工具，不需要急著否定。",
+            "likes": 1,
+            "reply_count": 1
           }
         ]
       },
@@ -214,37 +293,129 @@
         "title": "全球最賺錢的公司，換人了 #Shorts",
         "channel_title": "張義發 Ivan /中小企業美國上市之路",
         "published_at": "2026-12-09T00:43:48Z",
-        "views": 1462,
+        "views": 1522,
         "likes": 11,
         "comments_count": 0,
         "url": "https://www.youtube.com/watch?v=JL1YvXCoqVE",
-        "query_rank": 4,
+        "query_rank": 5,
         "comments_obtained_count": 0,
         "comments": []
       },
       {
-        "video_id": "mhGVk4yBXJ0",
-        "title": "迴旋鏢！六指淵罵完別人教AI賺錢，轉頭自己教你AI賺錢？｜阿不拉與小GY",
-        "channel_title": "阿不拉與小GY",
-        "published_at": "2026-12-08T08:00:34Z",
-        "views": 1073,
-        "likes": 4,
+        "video_id": "Wj2lYIxRudU",
+        "title": "AI越普及普通人越难赚钱？二八之后会不会变成残酷的二九八||AI的发展会不会导致人类自我毁灭",
+        "channel_title": "躺平叔带你了解真正的中国",
+        "published_at": "2026-12-11T09:00:22Z",
+        "views": 934,
+        "likes": 27,
+        "comments_count": 8,
+        "url": "https://www.youtube.com/watch?v=Wj2lYIxRudU",
+        "query_rank": 6,
+        "comments_obtained_count": 7,
+        "comments": [
+          {
+            "text": "在短视频行业  抖音是  铲子  橱窗 一条龙的卖啊",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "明年AGI实现，ai竞赛停止，开始立法限制ai的使用",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "不信抬头看，苍天饶过谁！",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "这么看北朝鲜模式遥遥领先啊，马斯克黄仁勋给老百姓发低保，老百姓见到他们痛哭流涕、蹦蹦跳跳。",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "美国都不可能做到2/98  中国怎么可能？？ 未来字节要么在新技术下慢慢“陨落”妖媚就直接国有化，才是可能的路径",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "R型经济比K型经济更准确，钱在富人之前流动，几乎不往底层流动。",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "国家本来就重资本，本来奴工们还是被需要的。现在有了AI，奴工都用不着了。好家伙，这下连宣传成本都省了，不得不感恩了，谁不感恩没饭吃了哈哈哈。赛博朋克的世界即将到来。",
+            "likes": 0,
+            "reply_count": 0
+          }
+        ]
+      },
+      {
+        "video_id": "8fXpFkkxgEA",
+        "title": "博通AI收入上调至1250亿美元！NVDA 10-Q终于提交，美联储却泼冷水，我准备反弹减仓AVGO",
+        "channel_title": "天才交易员",
+        "published_at": "2026-12-10T10:37:31Z",
+        "views": 1626,
+        "likes": 46,
         "comments_count": 0,
-        "url": "https://www.youtube.com/watch?v=mhGVk4yBXJ0",
-        "query_rank": 5,
+        "url": "https://www.youtube.com/watch?v=8fXpFkkxgEA",
+        "query_rank": 7,
         "comments_obtained_count": 0,
         "comments": []
+      },
+      {
+        "video_id": "PPXHZ5_VlB4",
+        "title": "祖克柏說 Muse 會幫大家賺錢？Meta Muse 今天台灣上線",
+        "channel_title": "C遊記 Ocean and Yvonne ",
+        "published_at": "2026-12-10T12:44:48Z",
+        "views": 1676,
+        "likes": 9,
+        "comments_count": 1,
+        "url": "https://www.youtube.com/watch?v=PPXHZ5_VlB4",
+        "query_rank": 8,
+        "comments_obtained_count": 1,
+        "comments": [
+          {
+            "text": "邀請碼：HAA86Q\n新用戶加入 48 小時內在設定兌換，雙方各得 10 億 Token\nhttps://muse.ai/join\n大家來賺 Token 吧！",
+            "likes": 0,
+            "reply_count": 0
+          }
+        ]
+      },
+      {
+        "video_id": "3pBZa1zgVKk",
+        "title": "余茂春反駁黃仁勳 晶片賣中國，賺錢和國安是兩筆帳",
+        "channel_title": "一時一刻 優視新聞直播 UChannel TV News",
+        "published_at": "2026-12-10T00:11:46Z",
+        "views": 1004,
+        "likes": 4,
+        "comments_count": 2,
+        "url": "https://www.youtube.com/watch?v=3pBZa1zgVKk",
+        "query_rank": 9,
+        "comments_obtained_count": 2,
+        "comments": [
+          {
+            "text": "波音飞机中国官员也坐着去开会。绝对不能卖。",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "于某村又为老共和华为立下了大功。",
+            "likes": 0,
+            "reply_count": 0
+          }
+        ]
       },
       {
         "video_id": "u4-8vBkdn3o",
         "title": "鴻海衝破10兆！真正賺錢的不是鴻海，而是這批台灣小廠#鴻海 #輝達 #ai供應鏈",
         "channel_title": "Chen boss",
         "published_at": "2026-12-09T02:47:37Z",
-        "views": 919,
+        "views": 951,
         "likes": 8,
         "comments_count": 2,
         "url": "https://www.youtube.com/watch?v=u4-8vBkdn3o",
-        "query_rank": 6,
+        "query_rank": 10,
         "comments_obtained_count": 1,
         "comments": [
           {
@@ -259,11 +430,24 @@
         "title": "【AI漫剧全集】穿成八零炮灰逆袭赚钱，卫生院医生竟是前世老公！《穿书了，但人在八零》第1~94集#KK爱看#AI短剧#漫剧#家庭#伦理",
         "channel_title": "KK爱看",
         "published_at": "2026-12-09T17:55:03Z",
-        "views": 700,
-        "likes": 10,
+        "views": 818,
+        "likes": 12,
         "comments_count": 0,
         "url": "https://www.youtube.com/watch?v=3ZGD4aqazpA",
-        "query_rank": 7,
+        "query_rank": 11,
+        "comments_obtained_count": 0,
+        "comments": []
+      },
+      {
+        "video_id": "_OMzdbK2sOk",
+        "title": "🔥12.10Ruby美股实盘直播；  博通AI收入暴增245%！英伟达却警告AI基建出问题？AI行情出现大分歧，谁才是真正赢家？#存储芯片 #AI芯片  #美股投资 #股票分析 #Ruby投资笔记",
+        "channel_title": "Ruby投资笔记",
+        "published_at": "2026-12-10T22:21:35Z",
+        "views": 1428,
+        "likes": 13,
+        "comments_count": 0,
+        "url": "https://www.youtube.com/watch?v=_OMzdbK2sOk",
+        "query_rank": 12,
         "comments_obtained_count": 0,
         "comments": []
       },
@@ -272,11 +456,24 @@
         "title": "AI時代賣鏟子比去掏金賺錢  #請大家一起訂閱 #葛瑞絲未來式",
         "channel_title": "葛瑞絲未來式",
         "published_at": "2026-12-08T11:30:27Z",
-        "views": 1055,
-        "likes": 3,
+        "views": 1090,
+        "likes": 4,
         "comments_count": 0,
         "url": "https://www.youtube.com/watch?v=ZX1U0iIkzbg",
-        "query_rank": 8,
+        "query_rank": 13,
+        "comments_obtained_count": 0,
+        "comments": []
+      },
+      {
+        "video_id": "mdZheCOSPF0",
+        "title": "2027年如何賺錢、開運、避風險？巨門化忌、AI變局與婚姻重整｜老闆的神秘學 EP57",
+        "channel_title": "老闆的神秘學",
+        "published_at": "2026-12-09T11:47:19Z",
+        "views": 943,
+        "likes": 24,
+        "comments_count": 0,
+        "url": "https://www.youtube.com/watch?v=mdZheCOSPF0",
+        "query_rank": 14,
         "comments_obtained_count": 0,
         "comments": []
       },
@@ -285,11 +482,11 @@
         "title": "你如何透過跨境電商賺錢？ ~ [Get Rich with AI]Ep31",
         "channel_title": "李偲睿 Esther Li 相聚一刻",
         "published_at": "2026-12-08T13:00:14Z",
-        "views": 559,
+        "views": 668,
         "likes": 10,
         "comments_count": 2,
         "url": "https://www.youtube.com/watch?v=DFETVzXrBAo",
-        "query_rank": 9,
+        "query_rank": 15,
         "comments_obtained_count": 2,
         "comments": [
           {
@@ -305,41 +502,57 @@
         ]
       },
       {
-        "video_id": "mdZheCOSPF0",
-        "title": "2027年如何賺錢、開運、避風險？巨門化忌、AI變局與婚姻重整｜老闆的神秘學 EP57",
-        "channel_title": "老闆的神秘學",
-        "published_at": "2026-12-09T11:47:19Z",
-        "views": 726,
-        "likes": 19,
-        "comments_count": 0,
-        "url": "https://www.youtube.com/watch?v=mdZheCOSPF0",
-        "query_rank": 10,
-        "comments_obtained_count": 0,
-        "comments": []
-      },
-      {
         "video_id": "NZt_LdLMNc0",
         "title": "最賺錢的公司，開始用別人的錢｜Michael Cembalest #Shorts",
         "channel_title": "訪談研究室 Interview Lab",
         "published_at": "2026-12-08T12:00:29Z",
-        "views": 548,
+        "views": 596,
         "likes": 1,
         "comments_count": 0,
         "url": "https://www.youtube.com/watch?v=NZt_LdLMNc0",
-        "query_rank": 11,
+        "query_rank": 16,
         "comments_obtained_count": 0,
         "comments": []
+      },
+      {
+        "video_id": "Ku7duKcFgPA",
+        "title": "網路都吹 AI 做軟體就能上架賺錢？我做了 87 個軟體、連遊戲都上架了，結果沒人用也沒人玩！",
+        "channel_title": "AI 真實測",
+        "published_at": "2026-12-09T02:00:17Z",
+        "views": 1027,
+        "likes": 7,
+        "comments_count": 4,
+        "url": "https://www.youtube.com/watch?v=Ku7duKcFgPA",
+        "query_rank": 17,
+        "comments_obtained_count": 3,
+        "comments": [
+          {
+            "text": "你用 AI 做出來的第一個軟體或作品，上架後真的有陌生人下載使用嗎？還是卡在不知道怎麼行銷？留言聊聊你的真實經驗！",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "嗯嗯 真是的情況是真有心去做好一套Ai開發軟體盈利，發現走不通只好轉向賣課程割韭菜。",
+            "likes": 1,
+            "reply_count": 0
+          },
+          {
+            "text": "你說的，確實是真實狀況。",
+            "likes": 1,
+            "reply_count": 0
+          }
+        ]
       },
       {
         "video_id": "fuNDyBN8cVY",
         "title": "肖战的脸被AI短剧偷去赚钱｜打码改名霄战也洗不白｜一张脸背后几百万的赔偿账单",
         "channel_title": "全速体育社",
         "published_at": "2026-12-09T15:30:31Z",
-        "views": 291,
-        "likes": 4,
+        "views": 315,
+        "likes": 5,
         "comments_count": 1,
         "url": "https://www.youtube.com/watch?v=fuNDyBN8cVY",
-        "query_rank": 12,
+        "query_rank": 18,
         "comments_obtained_count": 1,
         "comments": [
           {
@@ -350,15 +563,15 @@
         ]
       },
       {
-        "video_id": "MI2YQuotf3A",
-        "title": "AI越强，网络安全越赚钱？这只美股正在爆发！#CRWD#美股 #美股投资 #2027美股",
-        "channel_title": "超哥話美股",
-        "published_at": "2026-12-07T09:50:17Z",
-        "views": 249,
-        "likes": 5,
+        "video_id": "jLUaDu8z2Qc",
+        "title": "【Yipee科技新聞點評】「AI 音樂不能賺錢了？」，「Suno 老闆也表態支持？」YouTube 正式出手封殺「純 AI 生成音樂」賺錢！取消會員訂閱分潤、AI 翻唱恐遭一鍵下架！",
+        "channel_title": "三嘻行動哇 Yipee!",
+        "published_at": "2026-12-09T09:00:06Z",
+        "views": 473,
+        "likes": 7,
         "comments_count": 0,
-        "url": "https://www.youtube.com/watch?v=MI2YQuotf3A",
-        "query_rank": 13,
+        "url": "https://www.youtube.com/watch?v=jLUaDu8z2Qc",
+        "query_rank": 19,
         "comments_obtained_count": 0,
         "comments": []
       },
@@ -367,338 +580,128 @@
         "title": "如何讓AI為你賺錢？當所有人都在AI淘金，聰明人已經開始賣「鏟子」了！",
         "channel_title": "小獅子財經科技",
         "published_at": "2026-12-08T11:38:14Z",
-        "views": 156,
+        "views": 177,
         "likes": 5,
-        "comments_count": 1,
+        "comments_count": 2,
         "url": "https://www.youtube.com/watch?v=vahbDrCZWy4",
-        "query_rank": 14,
-        "comments_obtained_count": 1,
+        "query_rank": 20,
+        "comments_obtained_count": 2,
         "comments": [
+          {
+            "text": "這支影片用淘金熱的比喻把 AI 賺錢的邏輯講得很清楚：與其跟著大家去淘金，不如想想淘金的人需要什麼，也就是去「賣鏟子」。不過影片也提醒，靠提示詞、Skill 和工作流賺的只是技術普及的時間差，保質期可能只有一到兩年。真正長久的生意，像 Levi's 牛仔褲一樣，解決的是熱潮結束後仍然存在的需求。最後留下的問題很值得思考：當 AI 讓一切變便宜，什麼反而變貴了？",
+            "likes": 0,
+            "reply_count": 0
+          },
           {
             "text": "如何讓AI 為你賺錢的",
             "likes": 0,
             "reply_count": 0
           }
         ]
-      },
-      {
-        "video_id": "Eoyvub9ZxNo",
-        "title": "从股市估值到打工人的收入，算算AI这笔账",
-        "channel_title": "尖峰苏打",
-        "published_at": "2026-12-10T09:00:25Z",
-        "views": 122,
-        "likes": 21,
-        "comments_count": 2,
-        "url": "https://www.youtube.com/watch?v=Eoyvub9ZxNo",
-        "query_rank": 15,
-        "comments_obtained_count": 2,
-        "comments": [
-          {
-            "text": "我现在躺平",
-            "likes": 0,
-            "reply_count": 0
-          },
-          {
-            "text": "沙發",
-            "likes": 0,
-            "reply_count": 0
-          }
-        ]
-      },
-      {
-        "video_id": "V4_wTH_0QZw",
-        "title": "怎样用AI赚钱",
-        "channel_title": "AI商业- 陈昌文授权讲师",
-        "published_at": "2026-12-07T10:00:49Z",
-        "views": 203,
-        "likes": 4,
-        "comments_count": 0,
-        "url": "https://www.youtube.com/watch?v=V4_wTH_0QZw",
-        "query_rank": 16,
-        "comments_obtained_count": 0,
-        "comments": []
-      },
-      {
-        "video_id": "oi8wJQEcHI0",
-        "title": "導入 AI 卻沒多賺錢？李開復：員工只是每天早下班 30 分鐘 #shorts",
-        "channel_title": "隔壁桌同學",
-        "published_at": "2026-12-08T02:51:41Z",
-        "views": 271,
-        "likes": 3,
-        "comments_count": 0,
-        "url": "https://www.youtube.com/watch?v=oi8wJQEcHI0",
-        "query_rank": 17,
-        "comments_obtained_count": 0,
-        "comments": []
-      },
-      {
-        "video_id": "8i6nqa5lqtM",
-        "title": "【AI漫剧全集】她上综艺只想赚钱谁料自制道具竟成驱诡神器！《大小姐我物理驱诡》第1~114集#KK爱看#AI短剧#漫剧#家庭#伦理",
-        "channel_title": "KK爱看",
-        "published_at": "2026-12-09T13:36:56Z",
-        "views": 350,
-        "likes": 1,
-        "comments_count": 0,
-        "url": "https://www.youtube.com/watch?v=8i6nqa5lqtM",
-        "query_rank": 18,
-        "comments_obtained_count": 0,
-        "comments": []
-      },
-      {
-        "video_id": "zrc2tMuklos",
-        "title": "老婆排班太累，我用 AI 幫她做排班系統 #shorts #AI",
-        "channel_title": "yi cheg huang ",
-        "published_at": "2026-12-09T12:00:13Z",
-        "views": 241,
-        "likes": 2,
-        "comments_count": 0,
-        "url": "https://www.youtube.com/watch?v=zrc2tMuklos",
-        "query_rank": 19,
-        "comments_obtained_count": 0,
-        "comments": []
-      },
-      {
-        "video_id": "HChva5ak_eo",
-        "title": "芯片之外，AI 最赚钱的生意是“光”｜从零看懂光模块、中际旭创和 Coherent",
-        "channel_title": "李出戏",
-        "published_at": "2026-12-08T10:00:05Z",
-        "views": 308,
-        "likes": 2,
-        "comments_count": 0,
-        "url": "https://www.youtube.com/watch?v=HChva5ak_eo",
-        "query_rank": 20,
-        "comments_obtained_count": 0,
-        "comments": []
       }
     ],
     "AI副業": [
       {
-        "video_id": "bhHmTedLhZk",
-        "title": "ボイスクローンを作って1ヶ月経った結果｜作り方と注意事項",
-        "channel_title": "ガチ検証 | シズマ",
-        "published_at": "2026-12-07T11:00:34Z",
-        "views": 53199,
-        "likes": 643,
-        "comments_count": 129,
-        "url": "https://www.youtube.com/watch?v=bhHmTedLhZk",
+        "video_id": "k_IcuXtZPkw",
+        "title": "The Easiest Way To Make $500/Month With Grok Bot (COPY THIS)",
+        "channel_title": "By Joel Blackman",
+        "published_at": "2026-12-09T18:57:28Z",
+        "views": 18433,
+        "likes": 326,
+        "comments_count": 40,
+        "url": "https://www.youtube.com/watch?v=k_IcuXtZPkw",
         "query_rank": 1,
-        "comments_obtained_count": 20,
+        "comments_obtained_count": 18,
         "comments": [
           {
-            "text": "8.39ドル、金額以上に「自分の声を誰かが使いたいと思ってくれた」って事実に夢がある。",
-            "likes": 12,
+            "text": "If you're going to try and call me out, please atlleast with come facts.. I've got NOTHING to hide, the money i make is from my agency, and i've worked my arse off for 8 years to get it where it is today. I make these videos, I build the skool community, because helping people i actually love doing, i don't know why, i just do. But please don't come at me trying to compare me to other content creators or course sellers who claim they make moeny with an agency, but don't. \n\nWill i make money in the future from courses, skool, and YouTube.. yeah course i will, but atleast you're learning from someone who's done it themselves.\n\nLove you all, \nJoel",
+            "likes": 9,
             "reply_count": 2
           },
           {
-            "text": "シズマ「実は全てAIボイスでした。」\n\n視聴者「悪魔的だ…」",
-            "likes": 13,
-            "reply_count": 2
-          },
-          {
-            "text": "めっちゃ良い声だと思ってたので、割と本気で稼げそうですね。いいなあ。",
-            "likes": 13,
+            "text": "Dude your content is top tier. You make it feel so accessible. Keep doing what you do",
+            "likes": 1,
             "reply_count": 1
           },
           {
-            "text": "シズマさんイケボすぎて、いつも動画の内容が頭に入ってこないわ",
+            "text": "Since I started following you, I've found a lot of insight from your ventures with AI. You've shared some ideas that my own bot team thinks are pretty good. So, for anyone thinking these are just \"hype\" videos, they are hype that works if done right. Great content for businesses and individuals exploring the new age.",
+            "likes": 1,
+            "reply_count": 1
+          },
+          {
+            "text": "You do, you brother!! Keep going...Keep bringing value cos you are motivating people to get off their arses and do something with their lives!! Love your Skool community as well. God Bless",
+            "likes": 1,
+            "reply_count": 1
+          },
+          {
+            "text": "Hi Joel. Love your videos, content and Skool! Let the negative roll off and just keep being you. Love your work ethic and willingness to share your knowledge. Exciting Grok Bot times ahead!",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "I’ve been watching your videos a lot lately and appreciate them, thank you. You may have already covered this but for somebody new starting out, what’s a solid, reliable and secure way to accept payment from a client, especially if you don’t have a business bank account set up yet? Thanks again!",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "Hey Joel, love your videos, you clearly put a ton of effort into your content. Would love to connect and help take your edits to the next level!",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "Great idea. I just wonder how you connect your agent to different clients google account. Do you meet them to do that?",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "For the social media agent, how do you get content (edited videos and images) to post?",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "how is spending money in wise equates to earning? serious question.",
+            "likes": 0,
+            "reply_count": 3
+          },
+          {
+            "text": "Still waiting for the prompts from the last video and this video in the Skool Community",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "How do I sign up for the class? 😂",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "Don’t listen to these fools mate 👊 can you confirm tho that your gonna charge $97 pm for the review agent as I’m sure your previous videos mention going in at $39 or $49 to get clients in?",
+            "likes": 1,
+            "reply_count": 1
+          },
+          {
+            "text": "Lad you gone mental, messagge me you got the right flow",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "Selling the service is the hard part",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "I like you bro, thank you for being honest. Let’s me reach out to you",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "I've copied you but not got a nibble yet",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "That’s how I move, walk the walk 🌋🌋🌋🌋🫶🏾🫡 stop playn with my man 😪",
             "likes": 2,
             "reply_count": 1
-          },
-          {
-            "text": "シズマさんの声はとても素敵だから",
-            "likes": 4,
-            "reply_count": 1
-          },
-          {
-            "text": "前回の動画見て、絶対これやってそうだなと思ってました！\n貴重なデータ公開ありがとうございます",
-            "likes": 1,
-            "reply_count": 1
-          },
-          {
-            "text": "今回は「私でもできそう！」ってモノでわくわくしながら見せていただきました。\nYouTubeはスマホでなくリビングのテレビでそれなりのスピーカーを通して視聴するのですが、クローンボイスはなんというか、アップダウンしてるような波を感じるので割とすぐ聞き分けられました。でも声自体は全く違和感ないですね！すげぇなAI…",
-            "likes": 1,
-            "reply_count": 1
-          },
-          {
-            "text": "5:04 ここだ！！",
-            "likes": 4,
-            "reply_count": 1
-          },
-          {
-            "text": "初めまして！過去動画も拝見しています\nどんなに綿密に戦略を練った副業より既存の音声データを使っただけのボイスクローンの方が収益化効率が良いというのがまた…笑",
-            "likes": 0,
-            "reply_count": 1
-          },
-          {
-            "text": "いつもマイナスを掘って検証してくれてるからこそ\nここで稼いじゃって欲しい🥹",
-            "likes": 1,
-            "reply_count": 1
-          },
-          {
-            "text": "私はこのサービスを自分の声の安売りだと感じました",
-            "likes": 2,
-            "reply_count": 1
-          },
-          {
-            "text": "こんなのあるんですねー！シズマさんが本気出したらかなり稼げそう❕",
-            "likes": 1,
-            "reply_count": 1
-          },
-          {
-            "text": "3:30　あたり違和感感じるな～。空気が変わったかのような。",
-            "likes": 5,
-            "reply_count": 2
-          },
-          {
-            "text": "たしかにシズマボイスいいよな。よくあるAIテンプレ動画で使われている声っぽい。さて俺もシズマボイスでAI動画でも作るか・・・",
-            "likes": 2,
-            "reply_count": 1
-          },
-          {
-            "text": "お疲れ様です。\nとうとう声を商売にしたんですね〜\n声バズってYouTubeシズマさんだらけにならないかなぁ😊",
-            "likes": 4,
-            "reply_count": 1
-          },
-          {
-            "text": "シズマさん視聴は中の人とのコラボ動画から始まりそれから動画をみ始めたものですが初コメさせて頂きます。AIの音声なんですがStripeというものはからの一文ですかね？なんか声質が違う？って言うか",
-            "likes": 1,
-            "reply_count": 1
-          },
-          {
-            "text": "お疲れ様です。「利用された！」等は記事で見かける事はあったのですが、自ら売却（？）するサービスあるんですね！\n本人のコンテンツに影響しそうな諸刃の剣のような危険も若干ありそうな…でもクローンだから乗り切れるかな？因みに締め、おもろかったですw",
-            "likes": 0,
-            "reply_count": 1
-          },
-          {
-            "text": "シズマさん良い声されてるから需要ありそう\n女子向けのシチュエーションボイスの副業も稼げるのでは？😂",
-            "likes": 3,
-            "reply_count": 2
-          },
-          {
-            "text": "イケボが　ここに証明されました🐱",
-            "likes": 1,
-            "reply_count": 1
-          },
-          {
-            "text": "（実はAIに色々リサーチさせてた中で、偶然ヒットして使ってみてたり…w）",
-            "likes": 1,
-            "reply_count": 1
-          }
-        ]
-      },
-      {
-        "video_id": "p9UF28vDo6Y",
-        "title": "マイクラ×AI動画編集",
-        "channel_title": "walter_capcut",
-        "published_at": "2026-12-07T13:51:11Z",
-        "views": 10383,
-        "likes": 70,
-        "comments_count": 0,
-        "url": "https://www.youtube.com/watch?v=p9UF28vDo6Y",
-        "query_rank": 2,
-        "comments_obtained_count": 0,
-        "comments": []
-      },
-      {
-        "video_id": "PWbjGgnsvHs",
-        "title": "【速報】YouTubeがAI音楽を収益化から除外！？AI副業・量産チャンネルが次々とBANされる理由とGoogleの最新規制を徹底解説",
-        "channel_title": "プログラマー寺川@AI教えている大学教師",
-        "published_at": "2026-12-07T11:08:06Z",
-        "views": 6804,
-        "likes": 122,
-        "comments_count": 13,
-        "url": "https://www.youtube.com/watch?v=PWbjGgnsvHs",
-        "query_rank": 3,
-        "comments_obtained_count": 10,
-        "comments": [
-          {
-            "text": "AI生成にも素晴らしい作品はある。しかし、AI生成物に埋もれてしまうネットにはなってほしくない。\n人間の創造的な活動や表現の多様性を守ることは、AIを守ることにもつながると思う。\nAIのモデル崩壊を防ぐためにも、人間が生み出す新しい発想や、個性的で多様な創造活動が必要なのではないだろうか。",
-            "likes": 6,
-            "reply_count": 0
-          },
-          {
-            "text": "凄まじいまでのAiに対するググるの規制解説。素晴らしい動画です。勉強に成りました！",
-            "likes": 2,
-            "reply_count": 0
-          },
-          {
-            "text": "AI音楽結構好きだったんだけどなあ。アンビエント系とか。\nでも、Googleは「AIとか関係なくてコンテンツの質が大事」とか言ってたけど、AIコンテンツが過小評価される傾向は今後加速すると思う。\nもうAIと人間の戦争は始まってる。",
-            "likes": 0,
-            "reply_count": 0
-          },
-          {
-            "text": "こんばんわ。^_^ありがとうございます。私は美術や音楽してるので、人間味優先してくれたらありがたいなぁ。YouTube 、自分のオリジナル少しアップ過去チャンネルありますが、収益化云々でなく、記録として載せてました。こちらと関係ないかもですが、YouTubeってアップしてみたら会えない人の目に届くのかぁ。アナログ人間なので。。。活動は対面でやってますが。。。^_^\nそんな私もここ見にきてますしね✨✨",
-            "likes": 6,
-            "reply_count": 0
-          },
-          {
-            "text": "AIのASMR動画邪魔くさい。",
-            "likes": 1,
-            "reply_count": 0
-          },
-          {
-            "text": "これは難しいテーマですね。AI透かしが完璧かどうかという問いもありますけど、究極的にはコンテンツの良さで決めるべきだとは思います。人が作ったかAIが作ったかという判定に腐心するよりも良いものであれば評価するというスタンスが良い気がします。良いものとは何かの指標を研究したほうが良いかも？",
-            "likes": 0,
-            "reply_count": 0
-          },
-          {
-            "text": "著作権商法は美味しかったからな。 \nAIで知財の囲い込みもどんどん緩んでいくんやで。 \n知財の共有化社会にもどっていくんやろ",
-            "likes": 3,
-            "reply_count": 1
-          },
-          {
-            "text": "いい改正だね。不公平って一番腹立つからね。",
-            "likes": 0,
-            "reply_count": 0
-          },
-          {
-            "text": "ものまねタレントはVANされたら喜ぶべきか悲しむべきか？AIレベルに上手いってことやんな",
-            "likes": 1,
-            "reply_count": 0
-          },
-          {
-            "text": "このチャンネルは100％人間なので規制に引っ掛からなくて済みそうっすね\nと見せかけてAI寺川？w",
-            "likes": 3,
-            "reply_count": 2
-          }
-        ]
-      },
-      {
-        "video_id": "P9P3Rwrfgk8",
-        "title": "【2027年】AIを使って収益化停止されない動画をYouTube公式が暴露したので解説します【AI副業・在宅ワーク】",
-        "channel_title": "あっきーのYouTube塾",
-        "published_at": "2026-12-08T10:06:28Z",
-        "views": 6027,
-        "likes": 86,
-        "comments_count": 11,
-        "url": "https://www.youtube.com/watch?v=P9P3Rwrfgk8",
-        "query_rank": 4,
-        "comments_obtained_count": 5,
-        "comments": [
-          {
-            "text": "やってみたい🤩と思わせてくれる内容と熱量、ありがとうございます！\nYouTubeど素人ですが、ゼロからチャンネル設計を練り直してリトライしてみます！\nあっきーさん、\nやってみたい🤩と思わせる天才ですね！",
-            "likes": 0,
-            "reply_count": 1
-          },
-          {
-            "text": "完全AI音楽は全てNGになりますか？\n独自の考えや世界観を映像と音楽に落とし込んだもので他では体験できないものであっても\nSUNOで作った音楽動画というだけでバッサリですか？",
-            "likes": 0,
-            "reply_count": 0
-          },
-          {
-            "text": "あっきーさんいつもわかりやすく教えてくださりありがとうございます！AIで編集ですが、量産型にならないよう気をつけています🥹✨\n動画を見てみていて、AIっぽいな〜と思うと離脱しちゃってます😂💦\n612名、7,644時間までこれました！いつも学びをありがとうございます😊❤",
-            "likes": 0,
-            "reply_count": 1
-          },
-          {
-            "text": "自分のチャンネルが伸びたけど、構成をパクられたからAI映像使ったりAI映像で自分のチャンネルのキャラもつくりましたが収益停止されましたよ😅",
-            "likes": 1,
-            "reply_count": 1
-          },
-          {
-            "text": "5:51 この種の動画は僕もよく視聴していましたが、似通った話が多い上、現実社会での経験上、あり得ない話も多いので視聴を止めてしまいました。当該チャンネルのチャンネル登録も外しています。\nこの種の動画は収益化停止されるべきと考えます。",
-            "likes": 0,
-            "reply_count": 0
           }
         ]
       },
@@ -707,16 +710,16 @@
         "title": "【AI副業】声で稼ぐElevenLabsマネタイズ 完全ガイド｜稼ぐ仕組みと始め方を全公開",
         "channel_title": "ElevenLabs収益化ラボ",
         "published_at": "2026-12-09T10:00:06Z",
-        "views": 6015,
-        "likes": 141,
-        "comments_count": 18,
+        "views": 10188,
+        "likes": 228,
+        "comments_count": 20,
         "url": "https://www.youtube.com/watch?v=Rep66TmFibs",
-        "query_rank": 5,
-        "comments_obtained_count": 7,
+        "query_rank": 2,
+        "comments_obtained_count": 8,
         "comments": [
           {
             "text": "▼声の収益化を順番に学べる無料メルマガ（お得な情報もあるよ！）\nhttps://ritsuto.jp/p/r/ZfNAZuT0/yt_ep001_pin",
-            "likes": 0,
+            "likes": 2,
             "reply_count": 0
           },
           {
@@ -725,13 +728,8 @@
             "reply_count": 1
           },
           {
-            "text": "関連動画で\nこちらが出て来たので見てみました\nこの方が言ってるのはお気楽副業では無くて\n本気で声を売って収益化を狙ってですね！他の素人の人だと月1000円程度の利益その人次第ってこと？",
-            "likes": 1,
-            "reply_count": 1
-          },
-          {
             "text": "主は男性で売っているkuonは女性の声!?　別の話者に依頼して作ったのですか?　それともボイチェン!?",
-            "likes": 1,
+            "likes": 2,
             "reply_count": 1
           },
           {
@@ -741,12 +739,22 @@
           },
           {
             "text": "課金を維持していない状態でのボイス公開による報酬はもらえないのかな？そんな都合のいい話はないか？",
-            "likes": 2,
+            "likes": 3,
             "reply_count": 5
           },
           {
-            "text": "リスクリワード悪すぎビジネスやなw",
+            "text": "関連動画で\nこちらが出て来たので見てみました\nこの方が言ってるのはお気楽副業では無くて\n本気で声を売って収益化を狙ってですね！他の素人の人だと月1000円程度の利益その人次第ってこと？",
+            "likes": 1,
+            "reply_count": 1
+          },
+          {
+            "text": "まさに夢見たい。　でも・・・特殊詐欺とかに悪用されちゃったら怖いよー🫨",
             "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "リスクリワード悪すぎビジネスやなw",
+            "likes": 1,
             "reply_count": 1
           }
         ]
@@ -756,41 +764,180 @@
         "title": "【やめとけ】『Muse』で副業を始める前に、この動画だけは見てください",
         "channel_title": "ヒロキの自動化工場【45歳のリアル】",
         "published_at": "2026-12-08T11:00:29Z",
-        "views": 5773,
-        "likes": 85,
-        "comments_count": 12,
+        "views": 9679,
+        "likes": 124,
+        "comments_count": 20,
         "url": "https://www.youtube.com/watch?v=MIDoPy02FHs",
-        "query_rank": 6,
-        "comments_obtained_count": 6,
+        "query_rank": 3,
+        "comments_obtained_count": 11,
         "comments": [
           {
             "text": "これからもっとテンプレ発信者だらけになると思う😂\nスクールに参加する人が増えるから…",
-            "likes": 4,
+            "likes": 6,
             "reply_count": 0
           },
           {
-            "text": "非属人はイタチごっこですよね、、、\n今月、広告収益160万ほどですが、毎日不安です、、、\nだから、別ビジネスで稼げるように準備中です。\n\n食事の自動化は最終的に点滴とかなるかもですね😂\nヒロキ「作業中に点滴で飯食うねん」",
-            "likes": 3,
+            "text": "ここでも概要欄からLINEに誘導してんじゃん(笑)",
+            "likes": 5,
             "reply_count": 1
           },
           {
             "text": "メチャクチャ好きです、こういう配信。\n何回も払いましたよ、情報商材😂\n成果無し（笑）",
-            "likes": 4,
+            "likes": 5,
             "reply_count": 1
+          },
+          {
+            "text": "また新たに検証動画のチャンネルが出ましたね。\n『エビハラ』中々ツッコミが良かったです。",
+            "likes": 1,
+            "reply_count": 0
           },
           {
             "text": "そもそも儲かるのなら人に教えないよね",
-            "likes": 3,
+            "likes": 6,
             "reply_count": 1
           },
           {
-            "text": "きのうたまたま動画みたらAI副業プレミアム相談会リンクがあって高額コンサルうって稼いでるだけでしょう\nノート楽天ポイントはやったことないけれど労力の割にかせげなさそう",
+            "text": "社員て表現するのもだいぶ",
             "likes": 2,
             "reply_count": 1
           },
           {
-            "text": "ここでも概要欄からLINEに誘導してんじゃん(笑)",
+            "text": "そんなにみんな借金スタートなの？と思ったらそういうテンプレートのほうが売れそうですもんね…。",
+            "likes": 1,
+            "reply_count": 0
+          },
+          {
+            "text": "えっ！こんな話しただけで動画作れるの！って信じた私も騙されてますか？",
+            "likes": 4,
+            "reply_count": 1
+          },
+          {
+            "text": "ヒロキさん、YouTubeで収益化している番組ありますか？",
+            "likes": 1,
+            "reply_count": 1
+          },
+          {
+            "text": "非属人はイタチごっこですよね、、、\n今月、広告収益160万ほどですが、毎日不安です、、、\nだから、別ビジネスで稼げるように準備中です。\n\n食事の自動化は最終的に点滴とかなるかもですね😂\nヒロキ「作業中に点滴で飯食うねん」",
+            "likes": 5,
+            "reply_count": 1
+          },
+          {
+            "text": "きのうたまたま動画みたらAI副業プレミアム相談会リンクがあって高額コンサルうって稼いでるだけでしょう\nノート楽天ポイントはやったことないけれど労力の割にかせげなさそう",
             "likes": 3,
+            "reply_count": 1
+          }
+        ]
+      },
+      {
+        "video_id": "oqLZpCcOna4",
+        "title": "【Muse×LINEスタンプ】たった6セットの正月LINEスタンプで月60万4,853円！LINEスタンプで年金を支給してもらう、チート級の裏技【副業 AI おすすめ 在宅ワーク ChatGPT】",
+        "channel_title": "Haruto | AI自動化副業ラボ",
+        "published_at": "2026-12-10T09:00:16Z",
+        "views": 5921,
+        "likes": 167,
+        "comments_count": 59,
+        "url": "https://www.youtube.com/watch?v=oqLZpCcOna4",
+        "query_rank": 4,
+        "comments_obtained_count": 20,
+        "comments": [
+          {
+            "text": "「リスナーからの成果報告が多かった動画まとめました」\n▽見るだけで金運上がる！最強副業リスト▽\nhttps://www.youtube.com/playlist?list=PLBpnvpd4j5mI\n\n【\"本当に成果出た\"の声が多かった副業】結局何すれば成果を出せる？そう感じている人ほどこのリストに答え載ってます。",
+            "likes": 1,
+            "reply_count": 0
+          },
+          {
+            "text": "LINEスタンプ、いくつか作ったものの全く売れず凹んでたんですが、是非これやってみます！ありがとうございました！",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "Muse使ってみたいと思っていました。今回も楽しそうなものをご紹介いただき嬉しいです。早速やります。",
+            "likes": 2,
+            "reply_count": 1
+          },
+          {
+            "text": "Museを使ったスタンプ作り、楽しそうでかつ出来上がりがオリジナリティがすごいです。やってみたいです！",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "我が家の年賀状もそろそろどうしようと考えていた時で、Museも気になっていたのでいいタイミングでやってみます！",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "あけおめスタンプキャンペーンもあるのでやってみます。",
+            "likes": 1,
+            "reply_count": 1
+          },
+          {
+            "text": "Claude Code とRecrafを繋ぎ、Museも使い始め、連携を考えていたのでオンタイムで感激です。いつもありがとうございます🎉🎉",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "LINEスタンプを幾つか作りましたが全く売れず、疲労感だけが残っているところです。今回の作り方で、改めてスタンプを作ってみたいなと思いました！",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "Museかなり気になっているところでした。小泉構文笑っちゃいました😂今回の副業も楽しく取り組めそうです。ありがとうございます😊",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "museちょうど触り始めたところだったのでとても興味深く拝見しました！やってみたいと思います！",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "Museを使い始めたところなのでさっそく試してみたいです！",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "是非実践して見ます。\nいつもありがとうございます😊",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "Museは先週から使い始めました無料でもすごいです。早速Lineスタンプを作ってみます。",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "いつもありがとうございます\nさっそくやってみます！",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "こりゃ急いでやらなきゃ、直ぐにやるだな。ありがとうございます。",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "いつもありがとうございます！さっそくやってみます！",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "Muse使ってますがこういうのもできるんだって教えていただきました。やってみます",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "Museをどのように使っていいのか分からず、毎日の天気を教えてもらうだけでした😂\n早速教えていただいた事を実践してみようと思います😊",
+            "likes": 0,
+            "reply_count": 2
+          },
+          {
+            "text": "やってみたいです。いつもありがとうございます。",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "いつも素晴らしい情報をありがとうございます。\nMuseを使って、いろいろと作業をお願いしてやってもらっていましたが、あいまいな指示でも勝手にやってしまうところに甘んじていたところがあり、今回の動画で具体的な指示の仕方が分かり、いろいろなところでの作業の精度を高めていこうと思います。ただ、最後は、人間がしっかりとチェックをして、確認をしないといけないというところは耳が痛いところです。そこは、しっかりとやっていきたいと思います。",
+            "likes": 0,
             "reply_count": 1
           }
         ]
@@ -800,24 +947,253 @@
         "title": "【速報】最強生成AI、NanoBanana3でできる副業を徹底解説",
         "channel_title": "AI収益化ラボ",
         "published_at": "2026-12-09T11:04:04Z",
-        "views": 4783,
-        "likes": 27,
-        "comments_count": 2,
+        "views": 5999,
+        "likes": 33,
+        "comments_count": 3,
         "url": "https://www.youtube.com/watch?v=7n8bfM6gNFY",
-        "query_rank": 7,
+        "query_rank": 5,
         "comments_obtained_count": 0,
         "comments": []
+      },
+      {
+        "video_id": "fOHKPE6kWAs",
+        "title": "EASIEST AI Side Hustle (2027): How to Make $3,000 a MONTH Selling STICKERS on Etsy Print on Demand",
+        "channel_title": "Hannah Ebeling",
+        "published_at": "2026-12-08T14:00:05Z",
+        "views": 3875,
+        "likes": 130,
+        "comments_count": 8,
+        "url": "https://www.youtube.com/watch?v=fOHKPE6kWAs",
+        "query_rank": 6,
+        "comments_obtained_count": 3,
+        "comments": [
+          {
+            "text": "I've always wanted to sell stickers on Etsy but what always stops me is the price of the shipping.  Do you find that people are willing to pay that ???",
+            "likes": 6,
+            "reply_count": 4
+          },
+          {
+            "text": "The short hair looks really great and pretty on you, Hannah!",
+            "likes": 1,
+            "reply_count": 0
+          },
+          {
+            "text": "it is going to be crowded but VAlentines day and super bowl same day.",
+            "likes": 2,
+            "reply_count": 0
+          }
+        ]
+      },
+      {
+        "video_id": "p5N7ZB-USg0",
+        "title": "【人間超えAI】楽天ROOM×新エージェントAI「FLOTUS」で日給2万。5人中4人が10日でAランク達成した新技術と収益化ルートを初公開！【副業 おすすめ】【在宅ワーク】【Claude Code】",
+        "channel_title": "副業ハンターの神谷さん",
+        "published_at": "2026-12-08T11:15:34Z",
+        "views": 3164,
+        "likes": 97,
+        "comments_count": 34,
+        "url": "https://www.youtube.com/watch?v=p5N7ZB-USg0",
+        "query_rank": 7,
+        "comments_obtained_count": 20,
+        "comments": [
+          {
+            "text": "いつも有益な情報ありがとうございます！\n今を少しでも変えられるように頑張ってみます(*^^*)",
+            "likes": 1,
+            "reply_count": 0
+          },
+          {
+            "text": "本質を突いた大変濃い内容をいつもありがとうございます。",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "またとんでもないAIが現れたものですね…、仰るとおり「答えを作れる仕組みと学びを得る事」刺さりました！\n有益な情報をありがとうございます。",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "すごいAIですね\nいつも詳しく教えていただきありがとうございます",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "副業を頑張って未来への不安をなくしたいので使ってみたいです！",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "今を少しでも変えられればと拝観させていただきました",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "全く知らない初めて聞いた AIでした\n神谷さんが話してるのかと思うくらいに、そっくりな思考の AIですね\n\nとても、勉強になりました❣️\nありがとうございました！",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "AIの進化が凄まじいですね。",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "大変勉強になりました。いつも感心しながら拝見しています、また有益な情報をありがとうございます。フロータス知らなかったですが是非使ってみたいなと思いました！",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "まだ副業をやった事がないど素人で、この動画もたまたま通りかかっただけでしたが興味がわいて最後まで観てしまいました。\nこれも何かのタイミングだと思い、動こうと思います！有益な情報をありがとうございます。",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "今まで一度も聞いたことがないAIです。\n楽天room以外にも使えるみたいなので\n是非使ってみたい",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "FLOTUSめっちゃ気になります😊\nどんな感じかワクワクします‼️\n神谷さんいつも有益な情報ありがとうございます🎉",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "いつも有益な情報をありがとうございます😊\n神谷さんの分身、FLOTUSを使いたいと思いました☺️",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "楽天ルームを再開するところでした。はじめて使うAiですが、この機会に挑戦してみようと思います！",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "しっかり学んで、副業の何かひとつ、自分のものにしたいです。",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "FLOTUSすごく気になりました。\nいつも有益な情報をありがとうございます！",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "有益な情報ありがとうございます。\n勉強になりました。",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "貴重な情報ありがとうございます",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "初めて動画を拝見してから夢中になって見漁ってしまいました。\n会社に属さない働き方をしたいので、ぜひ実践してみたいと思います。",
+            "likes": 0,
+            "reply_count": 0
+          },
+          {
+            "text": "素晴らしいですね。フロータス。ぜひ使用してみたいです。",
+            "likes": 0,
+            "reply_count": 0
+          }
+        ]
+      },
+      {
+        "video_id": "Sk27XIU3gAI",
+        "title": "【LINEスタンプ副業が激変】LINEスタンプ、Museにどこまでまかせられる？売れ筋リサーチから申請の入力まで試してみた【AI副業】",
+        "channel_title": "ほっとけいこ　AIにまかせる在宅副業",
+        "published_at": "2026-12-10T09:00:18Z",
+        "views": 5373,
+        "likes": 79,
+        "comments_count": 6,
+        "url": "https://www.youtube.com/watch?v=Sk27XIU3gAI",
+        "query_rank": 8,
+        "comments_obtained_count": 3,
+        "comments": [
+          {
+            "text": "こりゃ楽だ。ありがとうございます。",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "すごい",
+            "likes": 0,
+            "reply_count": 1
+          },
+          {
+            "text": "うちもやったんだけど、自分で使うのにも買わないといけないのはちょっと納得いかないｗ\n申請して承認までめっちゃ長い。（最短２日、お正月用現在２週間待ってる）\n１０００円稼ぐのに５０個（セット）ぐらい売らないと・・・作るのと売れるのは別ですね。",
+            "likes": 1,
+            "reply_count": 1
+          }
+        ]
+      },
+      {
+        "video_id": "VpjoFQgypg8",
+        "title": "AI副業は9割稼げない!? 初月52万稼いだ「AI副業」のリアルな稼ぎ方",
+        "channel_title": "デイトラ",
+        "published_at": "2026-12-09T10:00:05Z",
+        "views": 3080,
+        "likes": 17,
+        "comments_count": 1,
+        "url": "https://www.youtube.com/watch?v=VpjoFQgypg8",
+        "query_rank": 9,
+        "comments_obtained_count": 1,
+        "comments": [
+          {
+            "text": "ありがとうございます！\nやはり時代はAI占い師なんですね！😊",
+            "likes": 0,
+            "reply_count": 0
+          }
+        ]
+      },
+      {
+        "video_id": "kslxiX-joRM",
+        "title": "【知らなきゃ損】Geminiの押すだけで劇的に変わる「隠れた神機能」10選！【AIスキルアカデミー】",
+        "channel_title": "AIスキルアカデミー",
+        "published_at": "2026-12-09T11:00:00Z",
+        "views": 3434,
+        "likes": 27,
+        "comments_count": 1,
+        "url": "https://www.youtube.com/watch?v=kslxiX-joRM",
+        "query_rank": 10,
+        "comments_obtained_count": 1,
+        "comments": [
+          {
+            "text": "🎁AIスキルアカデミーの無料セミナーです‼今、公式LINEに登録するだけで、誰でも参加が可能です！\r\n未来のAI活用スキルを一緒に手に入れましょう！\r\nhttps://liff.line.me/2008350808-5XKYzvKM/landing?follow=%40881ggxur&lp=RGRM8P&liff_id=2008350808-5XKYzvKM\r\n\r\n🎁🎁さらに特別プレゼントもご用意！キーワードは「魔法リスト」です！\r\n公式LINEにキーワードを送るだけで誰でも無料で受け取れるのでぜひ！！🎁🎁",
+            "likes": 0,
+            "reply_count": 0
+          }
+        ]
+      },
+      {
+        "video_id": "crb55HZDIlw",
+        "title": "これって合法？！？！#masonryai #副業 #ai副業 #aiツール #shorts",
+        "channel_title": "ayun🫐",
+        "published_at": "2026-12-10T11:25:09Z",
+        "views": 1142,
+        "likes": 6,
+        "comments_count": 1,
+        "url": "https://www.youtube.com/watch?v=crb55HZDIlw",
+        "query_rank": 11,
+        "comments_obtained_count": 1,
+        "comments": [
+          {
+            "text": "MPC",
+            "likes": 0,
+            "reply_count": 0
+          }
+        ]
       },
       {
         "video_id": "9kMvNcLXUVA",
         "title": "【ChatGPT】AIに専用メールアドレス！転送するだけで仕事を頼める",
         "channel_title": "AI副業情報のなぎちょ",
         "published_at": "2026-12-09T02:19:09Z",
-        "views": 1366,
+        "views": 1369,
         "likes": 4,
         "comments_count": 1,
         "url": "https://www.youtube.com/watch?v=9kMvNcLXUVA",
-        "query_rank": 8,
+        "query_rank": 12,
         "comments_obtained_count": 1,
         "comments": [
           {
@@ -828,15 +1204,60 @@
         ]
       },
       {
-        "video_id": "VpjoFQgypg8",
-        "title": "AI副業は9割稼げない!? 初月52万稼いだ「AI副業」のリアルな稼ぎ方",
-        "channel_title": "デイトラ",
-        "published_at": "2026-12-09T10:00:05Z",
-        "views": 2191,
-        "likes": 14,
+        "video_id": "pdHTlQz-JjQ",
+        "title": "Why Most AI Side Hustles Barely Make Money #sidehustle #ai",
+        "channel_title": "Darius Reed",
+        "published_at": "2026-12-10T06:00:31Z",
+        "views": 1632,
+        "likes": 16,
+        "comments_count": 1,
+        "url": "https://www.youtube.com/watch?v=pdHTlQz-JjQ",
+        "query_rank": 13,
+        "comments_obtained_count": 0,
+        "comments": []
+      },
+      {
+        "video_id": "6E9-DI2YFvY",
+        "title": "漏れた個人情報、AIで消せる？ #claude #個人情報",
+        "channel_title": "限界サラリーマンのAI副業",
+        "published_at": "2026-12-09T22:45:01Z",
+        "views": 1505,
+        "likes": 16,
+        "comments_count": 1,
+        "url": "https://www.youtube.com/watch?v=6E9-DI2YFvY",
+        "query_rank": 14,
+        "comments_obtained_count": 1,
+        "comments": [
+          {
+            "text": "動画の指示文をまとめました。Claudeにそのままコピペで使えます。\n\n【1】探す\n私の名前「（あなたの名前）」で、個人情報が載っているサイトを全部探して。サイトごとに、何が載っているかと、削除をお願いするページのリンクも付けて。\n\n【2】お願いの文を作る\nサイトごとに、削除をお願いする文を書いて。そのサイトの決まりに合わせて。\n\n【3】Chromeで出す（Claude in Chromeをつないでから）\nChromeでさっきのサイトを回って、削除のお願いを出して。送る前に、毎回私に確認して。\n\n【4】週に1回、同じチャットで\nまだ私の情報が見えるサイトと、返事がないお願いを教えて。\n\n※Claude in Chromeは「設定」→「コネクタ」からつなげます\n※送る内容は必ず自分の目で確かめてから送ってください。削除されるかはサイトしだいです\n\n僕もこれから自分で試すので、結果はまた投稿します！",
+            "likes": 0,
+            "reply_count": 0
+          }
+        ]
+      },
+      {
+        "video_id": "EdBEBmuIzZM",
+        "title": "170万人が見ちゃうAI動画の作り方!?🤯🤑",
+        "channel_title": "Rina AI活用クリエイター",
+        "published_at": "2026-12-10T09:31:48Z",
+        "views": 1194,
+        "likes": 22,
         "comments_count": 0,
-        "url": "https://www.youtube.com/watch?v=VpjoFQgypg8",
-        "query_rank": 9,
+        "url": "https://www.youtube.com/watch?v=EdBEBmuIzZM",
+        "query_rank": 15,
+        "comments_obtained_count": 0,
+        "comments": []
+      },
+      {
+        "video_id": "I3lGQ2BN32o",
+        "title": "AIで人が増えた仕事｜NVIDIAジェンスン・フアンが語る理由【AI先生】#AI #AI先生 #NVIDIA #ジェンスンフアン #AI副業",
+        "channel_title": "元キャバ店長りゅう.AIフリーランス1年生",
+        "published_at": "2026-12-10T10:00:04Z",
+        "views": 1274,
+        "likes": 6,
+        "comments_count": 0,
+        "url": "https://www.youtube.com/watch?v=I3lGQ2BN32o",
+        "query_rank": 16,
         "comments_obtained_count": 0,
         "comments": []
       },
@@ -845,37 +1266,11 @@
         "title": "32秒でAI UGC広告 🤯 masonryai #masonryai #aiビデオ #副業 #shorts",
         "channel_title": "Future with Yuki",
         "published_at": "2026-12-08T13:05:35Z",
-        "views": 1140,
+        "views": 1153,
         "likes": 3,
         "comments_count": 0,
         "url": "https://www.youtube.com/watch?v=3-WdWI2EGZM",
-        "query_rank": 10,
-        "comments_obtained_count": 0,
-        "comments": []
-      },
-      {
-        "video_id": "3nCcoG6i8t4",
-        "title": "ビル・ゲイツが感じた2回目の革命#AI #AI先生 #ビルゲイツ #ChatGPT #AI副業",
-        "channel_title": "元キャバ店長りゅう.AIフリーランス1年生",
-        "published_at": "2026-12-08T10:00:15Z",
-        "views": 1293,
-        "likes": 2,
-        "comments_count": 0,
-        "url": "https://www.youtube.com/watch?v=3nCcoG6i8t4",
-        "query_rank": 11,
-        "comments_obtained_count": 0,
-        "comments": []
-      },
-      {
-        "video_id": "acWYTiuC_us",
-        "title": "【月62万事例】Claudeだけで作る「あるあるクイズ本」が競合ゼロで一番楽な理由 #shorts",
-        "channel_title": "Haruto | AI自動化副業ラボ",
-        "published_at": "2026-12-08T11:00:33Z",
-        "views": 1261,
-        "likes": 2,
-        "comments_count": 0,
-        "url": "https://www.youtube.com/watch?v=acWYTiuC_us",
-        "query_rank": 12,
+        "query_rank": 17,
         "comments_obtained_count": 0,
         "comments": []
       },
@@ -888,7 +1283,7 @@
         "likes": 4,
         "comments_count": 1,
         "url": "https://www.youtube.com/watch?v=x1pzZGs2emQ",
-        "query_rank": 13,
+        "query_rank": 18,
         "comments_obtained_count": 1,
         "comments": [
           {
@@ -899,92 +1294,27 @@
         ]
       },
       {
-        "video_id": "7kLg0HbcOy4",
-        "title": "AIへの頼み方は一言足すだけで変わる #AI副業 #shorts",
-        "channel_title": "ひっと【AI副業・アフィリエイト攻略】",
-        "published_at": "2026-12-08T11:00:04Z",
-        "views": 1152,
+        "video_id": "acWYTiuC_us",
+        "title": "【月62万事例】Claudeだけで作る「あるあるクイズ本」が競合ゼロで一番楽な理由 #shorts",
+        "channel_title": "Haruto | AI自動化副業ラボ",
+        "published_at": "2026-12-08T11:00:33Z",
+        "views": 1330,
         "likes": 4,
         "comments_count": 0,
-        "url": "https://www.youtube.com/watch?v=7kLg0HbcOy4",
-        "query_rank": 14,
-        "comments_obtained_count": 0,
-        "comments": []
-      },
-      {
-        "video_id": "MLUpKKYnQDQ",
-        "title": "3分で1,000円の副業が舞い込んできたので、ChatGPTに調べさせた結果…【DAY8】 #100日チャレンジ #お金 #ai副業 #ビジネス",
-        "channel_title": "盲点商会",
-        "published_at": "2026-12-09T08:10:42Z",
-        "views": 954,
-        "likes": 3,
-        "comments_count": 0,
-        "url": "https://www.youtube.com/watch?v=MLUpKKYnQDQ",
-        "query_rank": 15,
-        "comments_obtained_count": 0,
-        "comments": []
-      },
-      {
-        "video_id": "oSC3jvl9F9E",
-        "title": "AI時代 フリーランスの危機｜奪われたのは仕事じゃない #フリーランス #AI",
-        "channel_title": "なつごん【フリーランスの次の一手】",
-        "published_at": "2026-12-07T12:00:04Z",
-        "views": 822,
-        "likes": 5,
-        "comments_count": 0,
-        "url": "https://www.youtube.com/watch?v=oSC3jvl9F9E",
-        "query_rank": 16,
-        "comments_obtained_count": 0,
-        "comments": []
-      },
-      {
-        "video_id": "fAUM1J1dXgw",
-        "title": "AIの作業場が、丸ごと消えた。",
-        "channel_title": "Snapknow",
-        "published_at": "2026-12-07T22:00:28Z",
-        "views": 1186,
-        "likes": 3,
-        "comments_count": 0,
-        "url": "https://www.youtube.com/watch?v=fAUM1J1dXgw",
-        "query_rank": 17,
-        "comments_obtained_count": 0,
-        "comments": []
-      },
-      {
-        "video_id": "box5oqfPCsU",
-        "title": "僕はAIに数億作らせて会社を辞めた28才 #ai副業 #chatgpt",
-        "channel_title": "そう【SNS×AI活用】",
-        "published_at": "2026-12-09T15:23:39Z",
-        "views": 1146,
-        "likes": 2,
-        "comments_count": 0,
-        "url": "https://www.youtube.com/watch?v=box5oqfPCsU",
-        "query_rank": 18,
-        "comments_obtained_count": 0,
-        "comments": []
-      },
-      {
-        "video_id": "TSHYuXpxF4I",
-        "title": "AIで紹介する物は2,000円以下にしぼる理由 #AI副業 #shorts",
-        "channel_title": "ひっと【AI副業・アフィリエイト攻略】",
-        "published_at": "2026-12-08T11:00:02Z",
-        "views": 1222,
-        "likes": 1,
-        "comments_count": 0,
-        "url": "https://www.youtube.com/watch?v=TSHYuXpxF4I",
+        "url": "https://www.youtube.com/watch?v=acWYTiuC_us",
         "query_rank": 19,
         "comments_obtained_count": 0,
         "comments": []
       },
       {
-        "video_id": "oneH-3u0e9c",
-        "title": "副業で覚えたAI、会社員の本業ではどう効いた？ #Shorts",
-        "channel_title": "シンプリストやまだの「副業会社員の生存戦略」",
-        "published_at": "2026-12-08T22:00:30Z",
-        "views": 962,
-        "likes": 1,
+        "video_id": "x6tL5dgv0JE",
+        "title": "【2027年最新】主婦がAI時代に稼げる在宅ワーク4選｜期待外れだったAI副業も紹介します",
+        "channel_title": "フリーランス主婦 Sayaka | ママキャン",
+        "published_at": "2026-12-11T06:54:49Z",
+        "views": 1079,
+        "likes": 20,
         "comments_count": 0,
-        "url": "https://www.youtube.com/watch?v=oneH-3u0e9c",
+        "url": "https://www.youtube.com/watch?v=x6tL5dgv0JE",
         "query_rank": 20,
         "comments_obtained_count": 0,
         "comments": []
@@ -992,6 +1322,6 @@
     ]
   },
   "sample_count": 40,
-  "execution_id": "gh-48517724237-attempt-1",
+  "execution_id": "gh-48768276242-attempt-1",
   "trigger": "schedule"
 }
