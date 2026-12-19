@@ -1296,6 +1296,29 @@
         "stale_or_invalid_videos": 0,
         "verified_72h": true
       }
+    },
+    {
+      "execution_id": "gh-50556261024-attempt-1",
+      "workflow": "Daily YouTube Research via MCP",
+      "status": "SUCCESS",
+      "started_at": "2026-12-19T23:54:34Z",
+      "completed_at": "2026-12-19T23:57:18.414862+00:00",
+      "github_run_id": "50556261024",
+      "github_run_attempt": "1",
+      "trigger": "schedule",
+      "recovery_attempt": false,
+      "mcp_endpoint": "https://youtube-ai-research-mcp.onrender.com/mcp",
+      "data": "PASS",
+      "reports": "PASS",
+      "verification": "PASS",
+      "failure_reason": null,
+      "recovery_action": null,
+      "data_generated_at": "2026-12-19T23:55:19.396778+00:00",
+      "data_verification": {
+        "fresh_videos": 40,
+        "stale_or_invalid_videos": 0,
+        "verified_72h": true
+      }
     }
   ]
 }
