@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T01:56:07.174716+00:00",
+  "generated_at": "2026-12-31T01:57:58.857572+00:00",
   "source": "YouTube Research MCP",
-  "sample_count": 38,
-  "word": "reports/2026-12-30/YouTube_AI趨勢研究雷達_2026-12-30_完整報告.docx",
-  "pptx": "reports/2026-12-30/YouTube_AI趨勢研究雷達_2026-12-30_簡報.pptx",
-  "chart": "reports/2026-12-30/top10_views.png",
+  "sample_count": 40,
+  "word": "reports/2026-12-31/YouTube_AI趨勢研究雷達_2026-12-31_完整報告.docx",
+  "pptx": "reports/2026-12-31/YouTube_AI趨勢研究雷達_2026-12-31_簡報.pptx",
+  "chart": "reports/2026-12-31/top10_views.png",
   "automation_status": "generated",
-  "execution_id": "gh-52658287919-attempt-1"
+  "execution_id": "gh-52880933207-attempt-1"
 }
